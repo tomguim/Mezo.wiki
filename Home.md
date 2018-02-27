@@ -1,1 +1,16 @@
-Welcome to the mezo wiki!
+# The Mezo Framework:
+
+## Manifesto
+
+## Constitution
+
+## Mezo Citizenship
+
+## Token Management
+
+## Internet
+
+## File Storage
+
+## Messaging
+
